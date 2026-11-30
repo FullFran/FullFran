@@ -13,19 +13,9 @@ habit to software: make the system understandable, test the important parts,
 and find out where it breaks before calling it done.
 
 **Currently**<br>
-— Lead AI Engineer @ Hagalink — backend, agents and applied AI<br>
+— AI Engineer @ Hagalink — backend, agents and applied AI<br>
 — PhD candidate in applied AI @ Universidad de Córdoba · CIEMAT<br>
 — Working mainly with Python, TypeScript, Go, PostgreSQL, queues and RAG
-
-**Some things I've built**<br>
-— [feedpulse](https://github.com/FullFran/feedpulse) — a queue-based ingestion
-service for more than 10,000 RSS sources<br>
-— [Hybrid-RAG-example](https://github.com/FullFran/Hybrid-RAG-example) —
-semantic and keyword retrieval fused with RRF<br>
-— [llm-pii-redactor](https://github.com/FullFran/llm-pii-redactor) — keeping
-personal data behind the application's boundary before it reaches an AI provider<br>
-— [agent-eval-tui](https://github.com/FullFran/agent-eval-tui) — local evaluation
-and OTLP traces for agent runs
 
 **What I use**<br>
 Linux (Pop!_OS), Ghostty, tmux, Neovim and zsh. I keep the setup reproducible
